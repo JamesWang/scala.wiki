@@ -1,4 +1,5 @@
-Welcome to the scala wiki!
+### Show given added by Scala type checker
+
 -Xprint:typer
 
  use this option to the compiler, it will show you what your code looks like after all 
