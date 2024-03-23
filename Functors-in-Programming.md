@@ -12,7 +12,7 @@ Here **Maybe** without type parameters is not a type, it's a type constructor, a
 it creates a new type, **Maybe** type constructor(type level function) maps a to **Maybe a**
 Haskell uses a **typeclass** to express functoriality:
 ```
-//we say fmap **lifts** a function
+//we say fmap lifts a function
 class Functor f where
     fmap :: (a->b) -> (f a -> f b)
 ```
