@@ -6,7 +6,7 @@
 
   * Error Handling
     ![image](https://github.com/user-attachments/assets/c07b6aa6-bcb5-4167-b882-705e70fd56c9)
-  * Designs based on **continuations **are simpler to compose than _monads_
+  * Designs based on **continuations**are simpler to compose than _monads_
   * **Structured Concurrency** 
     * [Java](https://docs.oracle.com/en/java/javase/21/core/structured-concurrency.html#GUID-CAC99F0A-8C9F-47D3-80BE-FFEBE7F2E300)
     * [Project Loom Video](https://www.youtube.com/watch?v=0mXGfsy7_Qo)   
