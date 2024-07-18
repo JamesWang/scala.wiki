@@ -9,3 +9,4 @@
     * [Project Loom Video](https://www.youtube.com/watch?v=0mXGfsy7_Qo)
 ### [What is "Direct Style"](https://medium.com/scala-3/scala-3-what-is-direct-style-d9c1bcb1f810)
 ### [Direct Style Effects](https://www.inner-product.com/posts/direct-style-effects/)
+### [Direct Style from softwaremill](https://ox.softwaremill.com/latest/basics/direct-style.html)
