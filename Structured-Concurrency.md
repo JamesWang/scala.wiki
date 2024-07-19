@@ -6,3 +6,5 @@
 * Concurrency is structured when the syntactic code structure bounds the lifetime of threads. When new threads 
   are spawned within a syntactic block, we can be sure that these threads are terminated when executing the block 
   ends.
+
+[Go statement considered harmful](https://vorpus.org/blog/notes-on-structured-concurrency-or-go-statement-considered-harmful/)
